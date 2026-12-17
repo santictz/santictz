@@ -1,38 +1,31 @@
-<h1 align="center">Hi 👋, I'm Santiago!</h1>
-<h3 align="center">A constantly growing backend oriented software developer from Argentina! 👨🏽‍💻🧉</h3>
+# Hi, I'm Santiago 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=santictz&label=Profile%20views&color=0e75b6&style=flat" alt="santictz" /> </p>
+**Senior Software Engineer · Santa Fe, Argentina 🇦🇷**
 
-<p align="left"> <a href="https://twitter.com/santictz" target="blank"><img src="https://img.shields.io/twitter/follow/santictz?logo=twitter&style=for-the-badge" alt="santictz" /></a> </p>
+I build web applications and APIs with C#, ASP.NET Core and Blazor. I work directly with US teams, taking features from the first conversation about requirements through deployment and production support.
 
-- 🔭 I’m currently working on [Fyo](https://www.fyo.com/) **as Backend Software Developer**
+I've worked in healthcare, agribusiness and localization. I especially enjoy building integrations and figuring out what happens when a service is slow, a message arrives twice or a requirement slips through the tests.
 
-- 🌱 I’m currently learning **Golang, ASP.NET Core and TypeScript**
+## What I'm building
 
-- 👨‍💻 All of my projects are available at [https://github.com/santictz/](https://github.com/santictz/)
+**SpecProof** · .NET, GitHub Actions  
+A passing test suite can still leave requirements unchecked. SpecProof links acceptance criteria to automated tests and reports which criteria passed, failed or remain unverified.
 
-- 📫 How to reach me: <sanfctz@gmail.com>
+**Bendito Sahumo** · Cloudflare Workers, PostgreSQL, Mercado Pago  
+I'm building a mobile-first store for a small artisan business in Argentina. Each branch gets a preview so we can try out changes to the catalog and checkout before they go live.
 
-- 🎉 During my spare time, I love playing RPG video games, reading science fiction books and technology related blog posts
+## Tools I use
 
-<hr>
+| Area | Technologies |
+| --- | --- |
+| Web | C#, ASP.NET Core, Blazor, JavaScript |
+| Data | SQL Server, Dapper, PostgreSQL |
+| Integrations | REST APIs, webhooks, Kafka, SignalR |
+| Testing | xUnit, Moq, FluentAssertions |
+| Delivery | Azure, Azure DevOps, Kubernetes, GitHub Actions |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/santictz" target="blank"><img align="center" src="https://raw.githubusercontent.com/Automattic/social-logos/master/svg-min/twitter.svg" alt="santictz" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/sanctz" target="blank"><img align="center" src="https://raw.githubusercontent.com/Automattic/social-logos/master/svg-min/linkedin.svg" alt="santictz" height="30" width="40" /></a>
-<a href="https://fb.com/santictz" target="blank"><img align="center" src="https://raw.githubusercontent.com/Automattic/social-logos/master/svg-min/facebook.svg" alt="santictz" height="30" width="40" /></a>
-<a href="https://instagram.com/santictz" target="blank"><img align="center" src="https://raw.githubusercontent.com/Automattic/social-logos/master/svg-min/instagram.svg" alt="santictz" height="30" width="40" /></a>
-</p>
+I'm exploring how to use executable specifications to review AI-assisted code changes.
 
-<hr>
+Outside work, I play tennis, swim and get lost in long JRPGs. My dog, Obi, makes sure I take breaks. 🐾
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/microsoft-sql-server.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> </p>
-
-<hr>
-
-<h3 align="left">Statistics:</h3>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=santictz&show_icons=true&locale=en&layout=compact" alt="santictz" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=santictz&show_icons=true&locale=en" alt="santictz" /></p>
+[LinkedIn](https://www.linkedin.com/in/sanctz/) · [Email](mailto:sanfctz@gmail.com)
