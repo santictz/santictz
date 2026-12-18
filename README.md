@@ -8,8 +8,8 @@ I've worked in healthcare, agribusiness and localization. I especially enjoy bui
 
 ## What I'm building
 
-**SpecProof** · .NET, GitHub Actions  
-A passing test suite can still leave requirements unchecked. SpecProof links acceptance criteria to automated tests and reports which criteria passed, failed or remain unverified.
+**VerdictTrail** · .NET, GitHub Actions  
+A passing test suite can still leave requirements unchecked. VerdictTrail links acceptance criteria to .NET tests and checks whether the evidence still matches the code under review.
 
 **Bendito Sahumo** · Cloudflare Workers, PostgreSQL, Mercado Pago  
 I'm building a mobile-first store for a small artisan business in Argentina. Each branch gets a preview so we can try out changes to the catalog and checkout before they go live.
