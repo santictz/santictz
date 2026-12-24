@@ -1,3 +1,10 @@
+<a href="https://santiagocortez.com.ar">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-oscuro.png">
+    <img src="assets/github-claro.png" width="100%" alt="Specify · Build with agents · Verify. santiagocortez.com.ar">
+  </picture>
+</a>
+
 # Hi, I'm Santiago 👋
 
 **Senior Software Engineer · Santa Fe, Argentina 🇦🇷**
@@ -28,4 +35,4 @@ I'm exploring how to use executable specifications to review AI-assisted code ch
 
 Outside work, I play tennis, swim and get lost in long JRPGs. My dog, Obi, makes sure I take breaks. 🐾
 
-[LinkedIn](https://www.linkedin.com/in/sanctz/) · [Email](mailto:sanfctz@gmail.com)
+[Portfolio](https://santiagocortez.com.ar) · [LinkedIn](https://www.linkedin.com/in/sanctz/) · [Email](mailto:sanfctz@gmail.com)
