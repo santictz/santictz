@@ -35,4 +35,4 @@ I'm exploring how to use executable specifications to review AI-assisted code ch
 
 Outside work, I play tennis, swim and get lost in long JRPGs. My dog, Obi, makes sure I take breaks. 🐾
 
-[Portfolio](https://santiagocortez.com.ar) · [LinkedIn](https://www.linkedin.com/in/sanctz/) · [Email](mailto:sanfctz@gmail.com)
+[Portfolio](https://santiagocortez.com.ar) · [LinkedIn](https://www.linkedin.com/in/sanctz/) · [Email](mailto:cortezsantiago@outlook.com)
