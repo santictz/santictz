@@ -15,7 +15,7 @@ I've worked in healthcare, agribusiness and localization. I especially enjoy bui
 
 ## What I'm building
 
-**VerdictTrail** · .NET, GitHub Actions  
+**[VerdictTrail](https://github.com/santictz/verdict-trail)** · .NET, GitHub Actions  
 A passing test suite can still leave requirements unchecked. VerdictTrail links acceptance criteria to .NET tests and checks whether the evidence still matches the code under review.
 
 **Bendito Sahumo** · Cloudflare Workers, PostgreSQL, Mercado Pago  
