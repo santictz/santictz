@@ -15,17 +15,23 @@ I've worked in healthcare, agribusiness and localization. I especially enjoy bui
 
 ## What I'm building
 
-**[VerdictTrail](https://verdict-trail.santiagocortez.com.ar)** · .NET, GitHub Actions  
+### <a href="https://verdict-trail.santiagocortez.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/verdict-trail-oscuro.svg"><img src="assets/verdict-trail-claro.svg" width="28" height="28" align="center" alt="VerdictTrail logo"></picture></a> [VerdictTrail](https://verdict-trail.santiagocortez.com.ar)
+
+C#, .NET 10, Blazor, GitHub Actions
+
 A passing test suite can still leave requirements unchecked. VerdictTrail links acceptance criteria to .NET tests and checks whether the evidence still matches the code under review. It's on [NuGet](https://www.nuget.org/packages/verdict-trail) as a preview and works with xUnit, NUnit, MSTest and TUnit. [Code](https://github.com/santictz/verdict-trail)
 
-**Bendito Sahumo** · Cloudflare Workers, PostgreSQL, Mercado Pago  
+### <img src="assets/bendito-sahumo.svg" width="28" height="28" align="center" alt="Bendito Sahumo logo"> Bendito Sahumo
+
+Astro, TypeScript, Cloudflare Workers, PostgreSQL, Mercado Pago
+
 I'm building a mobile-first store for a small artisan business in Argentina. Each branch gets a preview so we can try out changes to the catalog and checkout before they go live.
 
 ## Tools I use
 
 | Area | Technologies |
 | --- | --- |
-| Web | C#, ASP.NET Core, Blazor, JavaScript |
+| Web | C#, ASP.NET Core, Blazor, TypeScript, JavaScript |
 | Data | SQL Server, Dapper, PostgreSQL |
 | Integrations | REST APIs, webhooks, Kafka, SignalR |
 | Testing | xUnit, Moq, FluentAssertions |
