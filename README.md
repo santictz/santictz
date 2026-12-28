@@ -7,7 +7,7 @@
 
 # Hi, I'm Santiago 👋
 
-**Senior Software Engineer · Santa Fe, Argentina 🇦🇷**
+**Senior full-stack software engineer · Santa Fe, Argentina 🇦🇷**
 
 I build web applications and APIs with C#, ASP.NET Core and Blazor. I work directly with US teams, taking features from the first conversation about requirements through deployment and production support.
 
@@ -37,7 +37,7 @@ I'm building a mobile-first store for a small artisan business in Argentina. Eac
 | Testing | xUnit, Moq, FluentAssertions |
 | Delivery | Azure, Azure DevOps, Kubernetes, GitHub Actions |
 
-I'm exploring how to use executable specifications to review AI-assisted code changes.
+I write the acceptance criteria, let coding agents build, and check each criterion against test results before merging.
 
 Outside work, I play tennis, swim and get lost in long JRPGs. My dog, Obi, makes sure I take breaks. 🐾
 
